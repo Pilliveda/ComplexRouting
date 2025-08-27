@@ -1,0 +1,13 @@
+@model Assignment2.ECommerceAdvancedRouting.Models.Product
+
+@if (Model == null)
+{
+    <div>Model is null!</div>
+}
+else
+{
+    <h2>@Model.Name</h2>
+    <p><strong>Category:</strong> @Model.Category</p>
+    <p><strong>Price:</strong> @Model.Price.ToString("C")</p>
+    <p><strong>Description:</strong> @Model.Description</p>
+}

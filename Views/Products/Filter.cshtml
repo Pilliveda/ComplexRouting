@@ -1,0 +1,17 @@
+@model List<Assignment2.ECommerceAdvancedRouting.Models.Product>
+
+<h2>Products in @ViewBag.Category with Price Range @ViewBag.PriceRange</h2>
+
+@if (Model.Count == 0)
+{
+    <p>No products found.</p>
+}
+else
+{
+    <ul>
+        @foreach (var product in Model)
+        {
+            <li>@product.Name - @product.Price.ToString("C")</li>
+        }
+    </ul>
+}
